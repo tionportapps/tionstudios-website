@@ -5,7 +5,7 @@ portföyü. React 19 + Vite 7, Three.js, Lucide, DM Sans ve JetBrains Mono kulla
 Caddy statik `dist/` dosyalarını VPS'de sunar. Ayrı API/veritabanı yoktur;
 iletişim formu `info@tionport.com` alıcılı e-posta taslağı açar.
 
-Kaynak depo: [bilal-arikan/tionstudios-website](https://github.com/bilal-arikan/tionstudios-website).
+Kaynak depo: [tionportapps/tionstudios-website](https://github.com/tionportapps/tionstudios-website).
 Eski depo adı korunmuştur; ana dal `main`. [Yayın, domain ve geri alma](deploy/YAYIN.md).
 
 ## Geliştirme
