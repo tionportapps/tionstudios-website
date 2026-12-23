@@ -85,7 +85,7 @@ birebir eşleşti. DNS ve Caddy ayarları değiştirilmedi.
 | Önceki sürüm | `/var/www/tionport/releases/20261009-020626` |
 | Gelen paketler | `/home/hermes/tionport-incoming` |
 | Caddy | `myhermes-caddy`; `/home/hermes/stack/caddy/Caddyfile` |
-| Kaynak depo | [tionstudios-website](https://github.com/bilal-arikan/tionstudios-website), `main` |
+| Kaynak depo | [tionstudios-website](https://github.com/tionportapps/tionstudios-website), `main` |
 
 Ad sunucuları `desiree.ns.cloudflare.com` ve `rex.ns.cloudflare.com` olarak
 DNS sorgusuyla doğrulandı. Registrar Squarespace, Cloudflare proxy,
@@ -164,7 +164,7 @@ Ubuntu, Node 22, `npm ci`, `npm run check`, ardından `dist` artifact'i.
 VPS'ye otomatik dağıtım adımı yoktur.
 
 Denetimin başlangıç commit'i `1d6740458b57cc9f7ee007f4aafde494f9d09b3b` için
-[Validate website çalışması](https://github.com/bilal-arikan/tionstudios-website/actions/runs/34410492682)
+[Validate website çalışması](https://github.com/tionportapps/tionstudios-website/actions/runs/34410492682)
 başarılıdır. Bu sonuç, sonraki yerel belge temizliğinin uzak CI sonucu değildir.
 Yerel temizlik sonrası kontroller [ortak denetim kaydındadır](../../tion-dashboard/docs/DENETIM.md).
 
